@@ -1,0 +1,1 @@
+`pdoc *.py --docformat google --math -o ../docs/` in `qqz/`
